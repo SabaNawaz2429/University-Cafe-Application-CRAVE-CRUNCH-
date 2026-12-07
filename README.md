@@ -56,3 +56,5 @@ Join our community of developers creating universal apps.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
 
 Retrospective: Q1 Menu List completed.
+
+Retrospective: Q2 Menu Card completed.
