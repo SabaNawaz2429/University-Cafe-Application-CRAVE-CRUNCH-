@@ -58,3 +58,5 @@ Join our community of developers creating universal apps.
 Retrospective: Q1 Menu List completed.
 
 Retrospective: Q2 Menu Card completed.
+
+Retrospective: Q3 Order Total completed.
